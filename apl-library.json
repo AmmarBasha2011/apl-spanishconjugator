@@ -1,20 +1,20 @@
 {
-  "name": "spanishconjugator",
-  "package": "spanishconjugator",
-  "version": "1.0.0",
-  "title": "مكتبة spanishconjugator — مكتبة spanishconjugator للغة APL للغة APL",
-  "description": "مكتبة spanishconjugator للغة APL. كلمات عربية للغة APL تلف حزمة spanishconjugator.",
-  "entry": "spanishconjugator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spanishconjugator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spanishconjugator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spanishconjugator"
+ "name": "spanishconjugator",
+ "package": "spanishconjugator",
+ "version": "1.0.0",
+ "title": "مكتبة spanishconjugator للغة APL",
+ "description": "مكتبة spanishconjugator للغة APL. كلمات عربية للغة APL تلف حزمة spanishconjugator.",
+ "entry": "spanishconjugator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spanishconjugator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spanishconjugator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spanishconjugator"
 }
