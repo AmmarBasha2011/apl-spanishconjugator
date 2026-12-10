@@ -3,7 +3,7 @@
  "package": "spanishconjugator",
  "version": "1.0.0",
  "title": "مكتبة spanishconjugator للغة APL",
- "description": "مكتبة spanishconjugator للغة APL. كلمات عربية للغة APL تلف حزمة spanishconjugator.",
+ "description": "تصريف الأفعال الإسبانية بأسماء عربية: الأزمنة والضمائر والشواذ.",
  "entry": "spanishconjugator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
