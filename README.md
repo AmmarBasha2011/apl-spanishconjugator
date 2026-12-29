@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة spanishconjugator للغة APL
 
 مكتبة spanishconjugator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spanishconjugator`.
